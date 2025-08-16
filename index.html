@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>საიტის ინტერფეისი</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e6f2eb;
+      margin: 0;
+      padding: 0;
+    }
+    .header-box {
+      text-align: center;
+      padding: 15px;
+      margin-bottom: 15px;
+      border: 2px solid #2e8b57;
+      border-radius: 10px;
+      background-color: #f0fff4;
+    }
+    .header-box h1 {
+      color: #2e8b57;
+      margin: 5px 0;
+      font-size: 20px;
+    }
+    .header-box p {
+      color: red;
+      margin: 5px 0;
+      font-size: 14px;
+    }
+    .header-box span {
+      display: block;
+      margin-top: 5px;
+      color: #2e8b57;
+      font-weight: bold;
+    }
+    .container {
+      width: 95%;
+      max-width: 1000px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 15px;
+      border-radius: 12px;
+      border: 2px solid #2e8b57;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #2e8b57;
+      padding: 10px;
+      text-align: center;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #2e8b57;
+      color: white;
+    }
+    .photo {
+      width: 100px;
+      height: auto;
+      border: 2px solid #2e8b57;
+    }
+    .footer-btn {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .footer-btn button {
+      background-color: #2e8b57;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .footer-btn button:hover {
+      background-color: #256d47;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header-box">
+    <h1>გადასამოწმეთ პირადი მონაცემები და მისამართი ამომრჩეველთა ერთიან სიაში</h1>
+    <p>ყველა ცვლილება განხორციელდება ამომრჩეველთა ერთიან სიის სპეციალური გადამოწმების ფარგლებში!</p>
+    <span>(15.07.2025 მდგომარეობით)</span>
+  </div>
+
+  <div class="container">
+    <table>
+      <tr>
+        <th>სურათი</th>
+        <th>სახელი</th>
+        <th>პირადი ნომერი</th>
+        <th>გვარი</th>
+        <th>დაბ. თარიღი</th>
+        <th>მისამართი</th>
+        <th>ფაქტობრივად დასახლებული</th>
+        <th>ოჯახის წევრთა რაოდენობა</th>
+      </tr>
+      <tr>
+        <td><img src="myphoto.png" alt="photo" class="photo"></td>
+        <td>ნიკა</td>
+        <td>0165000113</td>
+        <td>ოგანესიანი</td>
+        <td>17.09.2005</td>
+        <td>გლდანის ხევი, კვარტალი 6 N</td>
+        <td>✓</td>
+        <td>06.09</td>
+      </tr>
+    </table>
+
+    <div class="footer-btn">
+      <button>ამ მისამართზე რეგისტრირებული პირების სია</button>
+    </div>
+  </div>
+
+  <div class="footer">
+    © საქართველოს ცენტრალური საარჩევნო კომისია
+  </div>
+
+</body>
+</html>
